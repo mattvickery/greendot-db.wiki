@@ -1,1 +1,1 @@
-Welcome to the JpaProjectTemplate wiki!
+Welcome to the greendot-db wiki!
